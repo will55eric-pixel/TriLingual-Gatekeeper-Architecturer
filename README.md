@@ -1,3 +1,5 @@
+# TriLingual-Gatekeeper-Architecturer
+A secure AI architecture with a restricted Core and dynamic internal language managed by a TriLingual Gatekeeper
 # TriLingual Gatekeeper Architecture (TLG)
 
 **A secure, modular AI reasoning system with a restricted Core and dynamic internal language.**
@@ -36,19 +38,6 @@ The Gatekeeper can update, extend, or completely change Language C over time. Th
 ## Architecture Diagram
 
 ```mermaid
-flowchart TD
-    Researchers[Researchers<br/>Language R] <--> Gatekeeper[Gatekeeper]
-    OtherAIs[Other AIs / Tools<br/>Language A] <--> Gatekeeper
-    Gatekeeper <-->|"Language C<br/>(Dynamic)"| Core[Core Engine<br/>YES / NO / I DON'T KNOW]
-What the CORE Is
-The CORE is a long‑term, non‑interpreting, non‑political, non‑narrative system designed to collect raw, physical, timestamped reality directly from sensors.
-It does not analyze, predict, summarize, or “understand.”
-It only records.
-
-This project is released freely so that anyone — now or in the future — can build on it, refine it, or implement it.
-The goal is simple:
-
-Start the structure now so future generations can finish it.
 flowchart TD
     Researchers[Researchers<br/>Language R] <--> Gatekeeper[Gatekeeper]
     OtherAIs[Other AIs / Tools<br/>Language A] <--> Gatekeeper
