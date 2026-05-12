@@ -49,3 +49,7 @@ This project is released freely so that anyone — now or in the future — can 
 The goal is simple:
 
 Start the structure now so future generations can finish it.
+flowchart TD
+    Researchers[Researchers<br/>Language R] <--> Gatekeeper[Gatekeeper]
+    OtherAIs[Other AIs / Tools<br/>Language A] <--> Gatekeeper
+    Gatekeeper <-->|"Language C<br/>(Dynamic)"| Core[Core Engine<br/>YES / NO / I DON'T KNOW]
